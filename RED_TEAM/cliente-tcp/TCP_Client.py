@@ -9,8 +9,8 @@ CYAN = '\033[36m'
 RESET = '\033[0m'
 
 # Definimos las variables
-SERVER_IP = "127.0.0.1"  # "0.0.0.0" no es válido para conectarse como cliente
-PORT = 9998  # ejemplo: 80=http, 22=ssh, 21=ftp
+SERVER_IP = "127.0.0.1" 
+PORT = 9998  
 
 def main():
     print(f"""{CYAN}
@@ -29,7 +29,7 @@ def main():
 
     try:
         # Conexión al servidor
-        client.connect((SERVER_IP, PORT))  # CORREGIDO: estaba usando punto (.) en lugar de coma (,)
+        client.connect((SERVER_IP, PORT))
         print(f'{GREEN}[+] Conectado a {SERVER_IP}:{PORT}{RESET}')
 
         while True:
@@ -50,5 +50,5 @@ def main():
         client.close()
         print(f'{YELLOW}[*] Conexión cerrada.{RESET}')
 
-if __name__ == '__main__':  # CORREGIDO: comillas estaban mal
+if __name__ == '__main__':
     main()
